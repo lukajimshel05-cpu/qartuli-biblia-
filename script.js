@@ -117,6 +117,8 @@ const Q = [
 const $ = id => document.getElementById(id);
 const all = s => document.querySelectorAll(s);
 let lang = "ka", v = 0, n = 0, score = 0, picked = null;
+const count = document.createElement("p");
+$("q").before(count);
 
 function render() {
   const t = T[lang];
@@ -126,6 +128,7 @@ function render() {
   $("ref").textContent = t.verses[v][1];
   $("list").replaceChildren(...t.list.map(x => Object.assign(document.createElement("li"), {textContent: x})));
   const done = n === Q.length;
+  count.textContent = done ? "" : (n + 1) + "/" + Q.length;
   $("msg").textContent = "";
   $("go").hidden = !done && picked === null;
   $("go").textContent = done ? t.again : n === Q.length - 1 ? t.result : t.next;
