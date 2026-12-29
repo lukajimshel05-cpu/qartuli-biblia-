@@ -1,0 +1,39 @@
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;700&display=swap" rel="stylesheet">
+
+<div class="lang">
+  <button id="globe" aria-label="Language" aria-expanded="false">🌐</button>
+  <div id="langs" hidden>
+    <button data-lang="ru">Русский</button>
+    <button data-lang="ka">ქართული</button>
+    <button data-lang="en">English</button>
+  </div>
+</div>
+
+<header>
+  <h1 data-t="title"></h1>
+  <p data-t="sub"></p>
+</header>
+
+<nav>
+  <button data-tab="bible" data-t="bible" aria-pressed="true"></button>
+  <button data-tab="quiz" data-t="quiz" aria-pressed="false"></button>
+</nav>
+
+<main>
+<section id="bible">
+  <h2 data-t="daily"></h2>
+  <div aria-live="polite">
+    <blockquote id="verse"></blockquote>
+    <cite id="ref"></cite>
+  </div>
+  <button id="next" data-t="other"></button>
+  <h2 data-t="stories"></h2>
+  <ul id="list"></ul>
+</section>
+<section id="quiz" hidden>
+  <h2 id="q"></h2>
+  <div id="opts"></div>
+  <p id="msg" aria-live="polite"></p>
+  <button id="go" hidden></button>
+</section>
+</main>
