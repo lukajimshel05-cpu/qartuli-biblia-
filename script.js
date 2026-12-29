@@ -1,11 +1,11 @@
 const T = {
-ka:{title:"სიტყვა ცხოვრებისა",sub:"ბიბლიური მუხლები და ამბები",bible:"ბიბლია",quiz:"კითხვები",daily:"დღის მუხლი",other:"სხვა მუხლი",stories:"ცნობილი ამბები",yes:"სწორია!",no:"არასწორია. სწორი პასუხია: ",next:"შემდეგი",result:"შედეგი",score:"თქვენი შედეგი: ",again:"თავიდან",
+ka:{master:"🏆 თქვენ მოიპოვეთ მასტერის ტიტული!",title:"სიტყვა ცხოვრებისა",sub:"ბიბლიური მუხლები და ამბები",bible:"ბიბლია",quiz:"კითხვები",daily:"დღის მუხლი",other:"სხვა მუხლი",stories:"ცნობილი ამბები",yes:"სწორია!",no:"არასწორია. სწორი პასუხია: ",next:"შემდეგი",result:"შედეგი",score:"თქვენი შედეგი: ",again:"თავიდან",
 verses:[["ღმერთი სიყვარულია.","1 იოანე 4:8"],["უფალია ჩემი მწყემსი, არაფერი მომაკლდება.","ფსალმუნი 22:1"],["თავდაპირველად ღმერთმა შექმნა ცა და მიწა.","დაბადება 1:1"],["ითხოვეთ და მოგეცემათ, ეძებეთ და ჰპოვებთ.","მათე 7:7"]],
 list:["სამყაროს შექმნა (დაბადება 1–2)","ნოეს კიდობანი (დაბადება 6–9)","დავითი და გოლიათი (1 მეფეთა 17)","ქრისტეს შობა (ლუკა 2)"]},
-ru:{title:"Слово жизни",sub:"Библейские стихи и истории",bible:"Библия",quiz:"Вопросы",daily:"Стих дня",other:"Другой стих",stories:"Известные истории",yes:"Верно!",no:"Неверно. Правильный ответ: ",next:"Дальше",result:"Результат",score:"Ваш результат: ",again:"Сначала",
+ru:{master:"🏆 Вы получили титул Мастера!",title:"Слово жизни",sub:"Библейские стихи и истории",bible:"Библия",quiz:"Вопросы",daily:"Стих дня",other:"Другой стих",stories:"Известные истории",yes:"Верно!",no:"Неверно. Правильный ответ: ",next:"Дальше",result:"Результат",score:"Ваш результат: ",again:"Сначала",
 verses:[["Бог есть любовь.","1 Иоанна 4:8"],["Господь — Пастырь мой; я ни в чем не буду нуждаться.","Псалом 22:1"],["В начале сотворил Бог небо и землю.","Бытие 1:1"],["Просите, и дано будет вам; ищите, и найдете.","Матфея 7:7"]],
 list:["Сотворение мира (Бытие 1–2)","Ноев ковчег (Бытие 6–9)","Давид и Голиаф (1 Царств 17)","Рождество Христово (Луки 2)"]},
-en:{title:"Word of Life",sub:"Bible verses and stories",bible:"Bible",quiz:"Questions",daily:"Verse of the day",other:"Another verse",stories:"Well-known stories",yes:"Correct!",no:"Not quite. The answer is: ",next:"Next",result:"Result",score:"Your score: ",again:"Start again",
+en:{master:"🏆 You earned the title of Master!",title:"Word of Life",sub:"Bible verses and stories",bible:"Bible",quiz:"Questions",daily:"Verse of the day",other:"Another verse",stories:"Well-known stories",yes:"Correct!",no:"Not quite. The answer is: ",next:"Next",result:"Result",score:"Your score: ",again:"Start again",
 verses:[["God is love.","1 John 4:8"],["The Lord is my shepherd; I shall not want.","Psalm 23:1"],["In the beginning God created the heaven and the earth.","Genesis 1:1"],["Ask, and it shall be given you; seek, and ye shall find.","Matthew 7:7"]],
 list:["The creation (Genesis 1–2)","Noah's ark (Genesis 6–9)","David and Goliath (1 Samuel 17)","The birth of Christ (Luke 2)"]}
 };
@@ -135,6 +135,7 @@ function render() {
   if (done) {
     $("q").textContent = t.score + score + " / " + Q.length;
     $("opts").replaceChildren();
+    if (Q.length - score <= 10) $("msg").textContent = t.master;
     return;
   }
   const right = Q[n][0];
