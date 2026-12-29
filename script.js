@@ -1,11 +1,11 @@
 const T = {
-ka:{master:"🏆 თქვენ მოიპოვეთ მასტერის ტიტული!",title:"სიტყვა ცხოვრებისა",sub:"ბიბლიური მუხლები და ამბები",bible:"ბიბლია",quiz:"კითხვები",daily:"დღის მუხლი",other:"სხვა მუხლი",stories:"ცნობილი ამბები",yes:"სწორია!",no:"არასწორია. სწორი პასუხია: ",next:"შემდეგი",result:"შედეგი",score:"თქვენი შედეგი: ",again:"თავიდან",
+ka:{levels:["ადვილი","საშუალო","რთული"],master:"🏆 თქვენ მოიპოვეთ მასტერის ტიტული!",title:"სიტყვა ცხოვრებისა",sub:"ბიბლიური მუხლები და ამბები",bible:"ბიბლია",quiz:"კითხვები",daily:"დღის მუხლი",other:"სხვა მუხლი",stories:"ცნობილი ამბები",yes:"სწორია!",no:"არასწორია. სწორი პასუხია: ",next:"შემდეგი",result:"შედეგი",score:"თქვენი შედეგი: ",again:"თავიდან",
 verses:[["ღმერთი სიყვარულია.","1 იოანე 4:8"],["უფალია ჩემი მწყემსი, არაფერი მომაკლდება.","ფსალმუნი 22:1"],["თავდაპირველად ღმერთმა შექმნა ცა და მიწა.","დაბადება 1:1"],["ითხოვეთ და მოგეცემათ, ეძებეთ და ჰპოვებთ.","მათე 7:7"]],
 list:["სამყაროს შექმნა (დაბადება 1–2)","ნოეს კიდობანი (დაბადება 6–9)","დავითი და გოლიათი (1 მეფეთა 17)","ქრისტეს შობა (ლუკა 2)"]},
-ru:{master:"🏆 Вы получили титул Мастера!",title:"Слово жизни",sub:"Библейские стихи и истории",bible:"Библия",quiz:"Вопросы",daily:"Стих дня",other:"Другой стих",stories:"Известные истории",yes:"Верно!",no:"Неверно. Правильный ответ: ",next:"Дальше",result:"Результат",score:"Ваш результат: ",again:"Сначала",
+ru:{levels:["Лёгкий","Средний","Сложный"],master:"🏆 Вы получили титул Мастера!",title:"Слово жизни",sub:"Библейские стихи и истории",bible:"Библия",quiz:"Вопросы",daily:"Стих дня",other:"Другой стих",stories:"Известные истории",yes:"Верно!",no:"Неверно. Правильный ответ: ",next:"Дальше",result:"Результат",score:"Ваш результат: ",again:"Сначала",
 verses:[["Бог есть любовь.","1 Иоанна 4:8"],["Господь — Пастырь мой; я ни в чем не буду нуждаться.","Псалом 22:1"],["В начале сотворил Бог небо и землю.","Бытие 1:1"],["Просите, и дано будет вам; ищите, и найдете.","Матфея 7:7"]],
 list:["Сотворение мира (Бытие 1–2)","Ноев ковчег (Бытие 6–9)","Давид и Голиаф (1 Царств 17)","Рождество Христово (Луки 2)"]},
-en:{master:"🏆 You earned the title of Master!",title:"Word of Life",sub:"Bible verses and stories",bible:"Bible",quiz:"Questions",daily:"Verse of the day",other:"Another verse",stories:"Well-known stories",yes:"Correct!",no:"Not quite. The answer is: ",next:"Next",result:"Result",score:"Your score: ",again:"Start again",
+en:{levels:["Easy","Medium","Hard"],master:"🏆 You earned the title of Master!",title:"Word of Life",sub:"Bible verses and stories",bible:"Bible",quiz:"Questions",daily:"Verse of the day",other:"Another verse",stories:"Well-known stories",yes:"Correct!",no:"Not quite. The answer is: ",next:"Next",result:"Result",score:"Your score: ",again:"Start again",
 verses:[["God is love.","1 John 4:8"],["The Lord is my shepherd; I shall not want.","Psalm 23:1"],["In the beginning God created the heaven and the earth.","Genesis 1:1"],["Ask, and it shall be given you; seek, and ye shall find.","Matthew 7:7"]],
 list:["The creation (Genesis 1–2)","Noah's ark (Genesis 6–9)","David and Goliath (1 Samuel 17)","The birth of Christ (Luke 2)"]}
 };
@@ -111,7 +111,27 @@ const Q = [
 [0,"რით შევიდა იესო იერუსალიმში?|სახედრით|ცხენით|ეტლით","На ком Иисус въехал в Иерусалим?|На осле|На коне|На колеснице","How did Jesus ride into Jerusalem?|On a donkey|On a horse|In a chariot"],
 [1,"სად ლოცულობდა იესო შეპყრობამდე?|ედემში|გეთსიმანიაში|კანაში","Где молился Иисус перед арестом?|В Эдеме|В Гефсимании|В Кане","Where did Jesus pray before his arrest?|Eden|Gethsemane|Cana"],
 [2,"რა ერქვა ადგილს, სადაც იესო ჯვარს აცვეს?|სინა|თაბორი|გოლგოთა","Как называлось место распятия?|Синай|Фавор|Голгофа","What was the place of the crucifixion called?|Sinai|Tabor|Golgotha"],
-[0,"რომელ კუნძულზე იხილა იოანემ გამოცხადება?|პატმოსზე|კვიპროსზე|კრეტაზე","На каком острове Иоанн получил Откровение?|Патмос|Кипр|Крит","On which island did John receive the Revelation?|Patmos|Cyprus|Crete"]
+[0,"რომელ კუნძულზე იხილა იოანემ გამოცხადება?|პატმოსზე|კვიპროსზე|კრეტაზე","На каком острове Иоанн получил Откровение?|Патмос|Кипр|Крит","On which island did John receive the Revelation?|Patmos|Cyprus|Crete"],
+[1,"ვინ ცოცხლობდა ყველაზე დიდხანს?|ადამი|მათუსალა|ნოე","Кто прожил дольше всех?|Адам|Мафусаил|Ной","Who lived the longest?|Adam|Methuselah|Noah"],
+[2,"რამდენი წელი იცოცხლა მათუსალამ?|930|950|969","Сколько лет прожил Мафусаил?|930|950|969","How many years did Methuselah live?|930|950|969"],
+[0,"ვინ იყო მოსეს სიმამრი?|იეთრო|ლაბანი|ბალაამი","Кто был тестем Моисея?|Иофор|Лаван|Валаам","Who was Moses' father-in-law?|Jethro|Laban|Balaam"],
+[1,"რომელი ქალაქიდან გამოვიდა აბრაამი?|ბაბილონიდან|ურიდან|ნინევიიდან","Из какого города вышел Авраам?|Вавилон|Ур|Ниневия","Which city did Abraham come from?|Babylon|Ur|Nineveh"],
+[2,"რომელ მთებზე გაჩერდა კიდობანი?|სინას|ლიბანის|არარატის","На каких горах остановился ковчег?|Синайских|Ливанских|Араратских","On which mountains did the ark come to rest?|Sinai|Lebanon|Ararat"],
+[0,"რომელი მსაჯული იყო ცაცია?|ეჰუდი|გედეონი|იფთახი","Какой судья был левшой?|Аод|Гедеон|Иеффай","Which judge was left-handed?|Ehud|Gideon|Jephthah"],
+[1,"რომელმა მეფემ იხილა წარწერა კედელზე?|ნაბუქოდონოსორმა|ბალთაზარმა|კიროსმა","Какой царь увидел надпись на стене?|Навуходоносор|Валтасар|Кир","Which king saw the writing on the wall?|Nebuchadnezzar|Belshazzar|Cyrus"],
+[2,"ვინ შეცვალა იუდა მოციქულთა შორის?|ბარნაბამ|სილამ|მატათამ","Кто заменил Иуду среди апостолов?|Варнава|Сила|Матфий","Who replaced Judas among the apostles?|Barnabas|Silas|Matthias"],
+[0,"ვინ იყო საულის მამა?|ყიში|იესე|ელკანა","Кто был отцом Саула?|Кис|Иессей|Елкана","Who was Saul's father?|Kish|Jesse|Elkanah"],
+[1,"რომელმა წინასწარმეტყველმა ამხილა დავითი?|გადმა|ნათანმა|სამუელმა","Какой пророк обличил Давида?|Гад|Нафан|Самуил","Which prophet rebuked David?|Gad|Nathan|Samuel"],
+[2,"ვინ იყო მეფე აქაბის ცოლი?|ათალია|მიქალი|იზებელი","Кто был женой царя Ахава?|Гофолия|Мелхола|Иезавель","Who was King Ahab's wife?|Athaliah|Michal|Jezebel"],
+[0,"რომელი სარდალი განკურნა ელისემ კეთრისგან?|ნაამანი|სისარა|ჰოლოფერნე","Какого военачальника Елисей исцелил от проказы?|Неемана|Сисару|Олоферна","Which commander did Elisha heal of leprosy?|Naaman|Sisera|Holofernes"],
+[1,"რომელ კუნძულზე აღმოჩნდა პავლე გემის დაღუპვის შემდეგ?|კვიპროსზე|მალტაზე|კრეტაზე","На каком острове оказался Павел после кораблекрушения?|Кипр|Мальта|Крит","On which island did Paul land after the shipwreck?|Cyprus|Malta|Crete"],
+[2,"ვის მოკვეთა ყური პეტრემ?|კაიაფას|ბარაბას|მალქოსს","Кому Пётр отсёк ухо?|Каиафе|Варавве|Малху","Whose ear did Peter cut off?|Caiaphas|Barabbas|Malchus"],
+[0,"ვინ იყო იაკობის პირველი ცოლი?|ლეა|რახილი|ბილჰა","Кто был первой женой Иакова?|Лия|Рахиль|Валла","Who was Jacob's first wife?|Leah|Rachel|Bilhah"],
+[1,"ვინ იყო იოსების უმცროსი ძმა?|ლევი|ბენიამინი|დანი","Кто был младшим братом Иосифа?|Левий|Вениамин|Дан","Who was Joseph's youngest brother?|Levi|Benjamin|Dan"],
+[2,"სად ეწოდათ მოწაფეებს პირველად ქრისტიანები?|იერუსალიმში|რომში|ანტიოქიაში","Где учеников впервые назвали христианами?|В Иерусалиме|В Риме|В Антиохии","Where were disciples first called Christians?|Jerusalem|Rome|Antioch"],
+[0,"ვინ იყო ბოაზის ცოლი?|რუთი|ნოემი|ორფა","Кто был женой Вооза?|Руфь|Ноеминь|Орфа","Who was Boaz's wife?|Ruth|Naomi|Orpah"],
+[1,"რამდენი ვაჟი ჰყავდა ნოეს?|2|3|4","Сколько сыновей было у Ноя?|2|3|4","How many sons did Noah have?|2|3|4"],
+[2,"რომელი ქალაქისკენ მიმავალს გამოეცხადა იესო სავლეს?|ტარსოსისკენ|იერიქონისკენ|დამასკოსკენ","По дороге в какой город Иисус явился Савлу?|Тарс|Иерихон|Дамаск","On the road to which city did Jesus appear to Saul?|Tarsus|Jericho|Damascus"]
 ];
 
 const $ = id => document.getElementById(id);
@@ -119,6 +139,17 @@ const all = s => document.querySelectorAll(s);
 let lang = "ka", v = 0, n = 0, score = 0, picked = null;
 const count = document.createElement("p");
 $("q").before(count);
+// easy: 50, medium: 100, hard: up to 250 (harder ones first)
+const POOLS = [Q.slice(0, 50), Q.slice(0, 100), Q.slice(100).concat(Q.slice(0, 100)).slice(0, 250)];
+let level = 0, pool = POOLS[0];
+const bar = document.createElement("div");
+bar.className = "levels";
+POOLS.forEach((p, k) => {
+  const b = document.createElement("button");
+  b.onclick = () => { level = k; pool = p; n = 0; score = 0; picked = null; render(); };
+  bar.append(b);
+});
+count.before(bar);
 
 function render() {
   const t = T[lang];
@@ -127,19 +158,23 @@ function render() {
   $("verse").textContent = t.verses[v][0];
   $("ref").textContent = t.verses[v][1];
   $("list").replaceChildren(...t.list.map(x => Object.assign(document.createElement("li"), {textContent: x})));
-  const done = n === Q.length;
-  count.textContent = done ? "" : (n + 1) + "/" + Q.length;
+  [...bar.children].forEach((b, k) => {
+    b.textContent = t.levels[k] + " (" + POOLS[k].length + ")";
+    b.setAttribute("aria-pressed", k === level);
+  });
+  const done = n === pool.length;
+  count.textContent = done ? "" : (n + 1) + "/" + pool.length;
   $("msg").textContent = "";
   $("go").hidden = !done && picked === null;
-  $("go").textContent = done ? t.again : n === Q.length - 1 ? t.result : t.next;
+  $("go").textContent = done ? t.again : n === pool.length - 1 ? t.result : t.next;
   if (done) {
-    $("q").textContent = t.score + score + " / " + Q.length;
+    $("q").textContent = t.score + score + " / " + pool.length;
     $("opts").replaceChildren();
-    if (Q.length - score <= 10) $("msg").textContent = t.master;
+    if (pool.length >= 100 && pool.length - score <= 10) $("msg").textContent = t.master;
     return;
   }
-  const right = Q[n][0];
-  const [q, ...answers] = Q[n][{ka:1, ru:2, en:3}[lang]].split("|");
+  const right = pool[n][0];
+  const [q, ...answers] = pool[n][{ka:1, ru:2, en:3}[lang]].split("|");
   $("q").textContent = q;
   if (picked !== null) $("msg").textContent = picked === right ? t.yes : t.no + answers[right];
   $("opts").replaceChildren(...answers.map((text, k) => {
@@ -153,7 +188,7 @@ function render() {
 
 $("next").onclick = () => { v = (v + 1) % T.ka.verses.length; render(); };
 $("go").onclick = () => {
-  if (n === Q.length) { n = 0; score = 0; } else n++;
+  if (n === pool.length) { n = 0; score = 0; } else n++;
   picked = null;
   render();
 };
