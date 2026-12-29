@@ -42,3 +42,6 @@ button{min-height:48px;border-radius:8px;touch-action:manipulation;-webkit-tap-h
   #next,#go{width:100%}
   .opt{padding:14px 16px;margin-top:10px;line-height:1.5}
 }
+.levels{display:flex;gap:8px}
+.levels button{flex:1;margin:0;padding:8px 4px;background:transparent;color:var(--ink);border:2px solid var(--red)}
+.levels button[aria-pressed="true"]{background:var(--red);color:#fff}
